@@ -8,6 +8,7 @@ I design and implement practical AI systems with an emphasis on context engineer
 
 ### Research & Development Focus
 
+- Honest evaluation in ML for finance: backtest overfitting, pre-registration, look-ahead bias
 - Context engineering for large language models (memory, retrieval-augmented generation, and ranking strategies)
 - Multi-agent systems for research assistance and structured workflows
 - Time-series forecasting and anomaly detection pipelines
@@ -26,12 +27,25 @@ I design and implement practical AI systems with an emphasis on context engineer
 
 ### Research
 
-| Paper / Project | Summary |
+Working papers, each with a Zenodo DOI and a public repository (data, code and paper).
+
+| Paper | Summary | Links |
+|---------|-------------|-------|
+| **Paying for Your Own Demand? Circular AI Deals and Stock Prices** | Preregistered event study of vendor-financing deals among AI firms (Dec 2026) | [DOI](https://doi.org/10.5281/zenodo.24745416) · [repo](https://github.com/Navid-A-08/Circular-AI-Deals) |
+| **Can AI Spot a False Strategy?** | Do local language models catch backtest overfitting? Mostly not: look-ahead bias was missed in every case (Oct 2026) | [DOI](https://doi.org/10.5281/zenodo.24691323) · [repo](https://github.com/Navid-A-08/AI-False_Strategy) |
+| **Are AI Trading Agents Skilful or Lucky?** | Statistical audit of published results for LLM-based trading agents (Oct 2026) | [DOI](https://doi.org/10.5281/zenodo.23238703) · [repo](https://github.com/Navid-A-08/LLM-Trading-Audit) |
+| **The False Strategy Problem in ML for Finance** | Why it is dangerously easy to discover "profitable" rules that do not exist (Oct 2026) | [DOI](https://doi.org/10.5281/zenodo.23085798) · [repo](https://github.com/Navid-A-08/False-Strategy-Problem) |
+| **Early-Warning Signals for U.S. Bank Failures** | Pre-registered walk-forward evaluation on official FDIC data, 2001 onward | [repo](https://github.com/Navid-A-08/fdic-failure-walkforward-eval) |
+| **Forward Test** | Live, pre-registered weekly forward test of simple strategies on ten markets | [repo](https://github.com/Navid-A-08/Forward-test) |
+
+---
+
+### Finance Tools
+
+| Project | Description |
 |---------|-------------|
-| **[Are AI Trading Agents Skilful or Lucky?](https://github.com/Navid-A-08/LLM-Trading-Audit)** | Statistical audit of published results for LLM-based trading agents (working paper, Oct 2026) |
-| **[The False Strategy Problem in ML for Finance](https://github.com/Navid-A-08/False-Strategy-Problem)** | Why it is dangerously easy to discover "profitable" rules that do not exist (working paper, Oct 2026) |
-| **[Can AI Spot a False Strategy?](https://github.com/Navid-A-08/AI-False_Strategy)** | Testing whether open-source language models catch backtest overfitting |
-| **[Forward Test](https://github.com/Navid-A-08/Forward-test)** | Live, pre-registered weekly forward test of simple strategies on ten markets |
+| **[AsFiled](https://github.com/Navid-A-08/asfiled)** | Point-in-time "as-of" queries over as-reported SEC filings, flagging when a later restatement would leak look-ahead into a backtest |
+| **[AllocSpec](https://github.com/Navid-A-08/allocspec)** | Compiles a plain-English investment-policy paragraph into verified constraints and a solved portfolio |
 
 ---
 
