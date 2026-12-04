@@ -27,11 +27,12 @@ I design and implement practical AI systems with an emphasis on context engineer
 
 ### Research
 
-Working papers, each with a Zenodo DOI and a public repository (data, code and paper).
+Working papers on Zenodo, most with a public repository (data, code and paper).
 
 | Paper | Summary | Links |
 |---------|-------------|-------|
 | **Paying for Your Own Demand? Circular AI Deals and Stock Prices** | Preregistered event study of vendor-financing deals among AI firms (Dec 2026) | [DOI](https://doi.org/10.5281/zenodo.24745416) · [repo](https://github.com/Navid-A-08/Circular-AI-Deals) |
+| **Is the AI Crown Worth Anything?** | Do prediction-market odds on the top AI model move Big Tech stocks? Mostly no, across 471 nights (Dec 2026) | [DOI](https://doi.org/10.5281/zenodo.24721019) |
 | **Can AI Spot a False Strategy?** | Do local language models catch backtest overfitting? Mostly not: look-ahead bias was missed in every case (Oct 2026) | [DOI](https://doi.org/10.5281/zenodo.24691323) · [repo](https://github.com/Navid-A-08/AI-False_Strategy) |
 | **Are AI Trading Agents Skilful or Lucky?** | Statistical audit of published results for LLM-based trading agents (Oct 2026) | [DOI](https://doi.org/10.5281/zenodo.23238703) · [repo](https://github.com/Navid-A-08/LLM-Trading-Audit) |
 | **The False Strategy Problem in ML for Finance** | Why it is dangerously easy to discover "profitable" rules that do not exist (Oct 2026) | [DOI](https://doi.org/10.5281/zenodo.23085798) · [repo](https://github.com/Navid-A-08/False-Strategy-Problem) |
