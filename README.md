@@ -45,6 +45,7 @@ Working papers on Zenodo, most with a public repository (data, code and paper).
 
 | Project | Description |
 |---------|-------------|
+| **[RealEdge](https://github.com/Navid-A-08/RealEdge)** | Is your backtest's edge real, or just luck? An interactive deflated Sharpe ratio calculator that counts every strategy you tried. **[Try it live](https://navid-a-08.github.io/RealEdge/)** |
 | **[AsFiled](https://github.com/Navid-A-08/asfiled)** | Point-in-time "as-of" queries over as-reported SEC filings, flagging when a later restatement would leak look-ahead into a backtest |
 | **[AllocSpec](https://github.com/Navid-A-08/allocspec)** | Compiles a plain-English investment-policy paragraph into verified constraints and a solved portfolio |
 
