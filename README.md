@@ -56,7 +56,7 @@ Working papers on Zenodo, most with a public repository (data, code and paper).
 |---------|-------------|
 | **[AI-ChatBot](https://github.com/Navid-A-08/AI-ChatBot)** | Context-aware conversational system with memory management, RAG, context ranking, tool use, and evaluation framework |
 | **[AI-research-assistant](https://github.com/Navid-A-08/AI-research-assistant)** | Multi-agent pipeline for reading scientific papers, answering questions with citations, and generating research recommendations |
-| **[Breast Cancer Histopathology Classifier](https://github.com/Navid-A-08/breast-cancer-histopathology-classifier)** | Benign vs malignant classification with fine-tuned ResNet18 on BreakHis, explained with Grad-CAM |
+| **[Forecasting-Pipeline-Hourly-Energy-Consumption](https://github.com/Navid-A-08/Forecasting-Pipeline-Hourly-Energy-Consumption)** | End-to-end machine learning pipeline for hourly energy consumption forecasting using ensemble methods |
 | **shenaseyar** (private) | Validation system for Persian electronic invoices (سامانه مودیان), checking product ID, description, and VAT consistency |
 
 More projects on my [repositories page](https://github.com/Navid-A-08?tab=repositories).
